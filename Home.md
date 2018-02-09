@@ -29,9 +29,9 @@ Any SIP Registrar and SIP Presence agent on the internet today (estimated to be 
  Media Flow & SIP Signaling:
 
 
+![DOTS](https://media.licdn.com/mpr/mpr/AAMAAQDGAAgAAQAAAAAAABAwAAAAJGRiODBlMjY4LWY3MWYtNDcyOC04ZjY0LTRhNzk4NzMzNGNlZA.png)
 
-
-As you can see on the right the SIP endpoint will chose the closest available node to perform the SIP registration/subscription on and when a call is initiated, routed by SIP nodes and connected (200OK) the media flow will be done directly between the sip endpoints using built-in SRTP on the SIP client software utilized by users.
+As you can see on the graph the SIP endpoint will chose the closest available node to perform the SIP registration/subscription on and when a call is initiated, routed by SIP nodes and connected (200OK) the media flow will be done directly between the sip endpoints using built-in SRTP on the SIP client software utilized by users.
 
 The SIP signaling will happen on the decentralized SIP nodes which are interconnected and replicated across the world so it is never relaying on a single node or institution to perform the transaction, incase the SIP client fails to connect on a node it will auto-retry to the next closest one until it receives the 200OK and registers successfully.
 
